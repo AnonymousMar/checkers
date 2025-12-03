@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="tablet.css">
+    <link rel="stylesheet" href="laptop.css">
+</head>
+<body>
+    <div class="container">
+        <div class="center">
+            <div id="winnerModal" class="modal">
+                <div class="modal-content">
+                    <h2 id="winnerText"></h2>
+                    <button onclick="closeModal()">OK</button>
+                </div>
+            </div>
+        <div class="title">
+            <h1>Checkers Game</h1>
+            </div>
+        <div class="turn">
+            <h3>Turn:<span id="current-turn">White</span></h3>
+        </div>
+        
+         <div id="board" class="board"></div>
+         <div class="button">
+            <button class="new-game">New Game</button>
+         </div>
+         </div>
+    </div>
+</body>
+<script src="js/board.js"></script>
+<script src="js/rules.js"></script>
+<script src="js/render.js"></script>
+<script src="js/evens.js"></script>
+<script src="js/game.js"></script>
+</html>

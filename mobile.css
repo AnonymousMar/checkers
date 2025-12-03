@@ -1,0 +1,16 @@
+@media (max-width: 479px) {
+    .board{
+        grid-template-columns: repeat(8, 35px);
+        grid-template-rows: repeat(8, 35px);
+        margin-bottom: 20px;
+    }
+    .cell {
+        width: 35px;
+        height: 35px;
+    } 
+    .piece{
+        width: 30px;
+        height: 30px;
+    }
+    }
+
